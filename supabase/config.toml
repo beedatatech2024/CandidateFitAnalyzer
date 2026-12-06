@@ -1,0 +1,4 @@
+# Supabase configuration
+
+[functions.analyze-candidate]
+verify_jwt = false
